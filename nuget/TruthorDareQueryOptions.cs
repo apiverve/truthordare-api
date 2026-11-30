@@ -17,7 +17,7 @@ namespace APIVerve.API.TruthorDare
         public string Type { get; set; }
 
         /// <summary>
-        /// Include adult/spicy prompts
+        /// Include mature (18+) prompts
         /// </summary>
         [JsonProperty("adult")]
         public bool? Adult { get; set; }
